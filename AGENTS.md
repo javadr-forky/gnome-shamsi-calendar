@@ -29,7 +29,7 @@ extension/gnome_45/shamsi-calendar@gnome.scr.ir/
 
 - No unit tests, linter, typechecker, or CI. Verification is manual against a live gnome-shell. `TODO` (root) is an empty placeholder — not a build task def.
 - After editing the gschema XML you **must** recompile the schema or runtime reads will fail: run `glib-compile-schemas ./extension/<version-dir>/shamsi-calendar@gnome.scr.ir/schemas/` (see `DeveloperTools.txt`).
-- Install for testing: `./1-install.sh` — auto-detects your GNOME version via `gnome-shell --version`, copies the matching folder to `~/.local/share/gnome-shell/extensions/shamsi-calendar@gnome.scr.ir/`, installs bundled fonts (Vazirmatn) to `~/.local/share/fonts/shamsiCalendarFonts/`, and compiles the schema. Then restart gnome-shell and run `./2-install.sh` (disables then enables the extension).
+- Install for testing: `./install.sh` — auto-detects your GNOME version via `gnome-shell --version`, copies the matching folder to `~/.local/share/gnome-shell/extensions/shamsi-calendar@gnome.scr.ir/`, installs bundled fonts (Vazirmatn) to `~/.local/share/fonts/shamsiCalendarFonts/`, and compiles the schema. Then it (re)enables the extension; on a first install, restart gnome-shell and re-run `./install.sh`.
 - Restart gnome-shell to pick changes: Xorg `Alt+F2 → r`; Wayland — full logout/login, or a nested test shell via `dbus-run-session -- gnome-shell --nested --wayland`.
 - View errors: `journalctl /usr/bin/gnome-shell | grep 'shamsi-calendar@gnome.scr.ir'`.
 
