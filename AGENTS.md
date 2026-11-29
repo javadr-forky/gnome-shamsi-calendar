@@ -24,6 +24,8 @@ extension/gnome_45/shamsi-calendar@gnome.scr.ir/
 - `Events.js` + `events/*.js` — holiday/event data (Persian, Islamic, Gregorian, old-Persian).
 - `schemas/org.gnome.shell.extensions.shamsi-calendar.gschema.xml` — all settings keys (settings-schema id `org.gnome.shell.extensions.shamsi-calendar`).
 - `sound.js`, `sounds/*.ogg` — Azan playback.
+- `systemCalendar.js` + `events/systemEvents.js` — read-only events from the system calendar via the `org.gnome.Shell.CalendarServer` D-Bus service (shares its time range with the shell's own date menu).
+- `events/personalEvents.js` — personal events stored in the `personal-events` (`as`) key as `M/D title` (yearly) or `Y/M/D title` (once); added from the popup's events tab, listed/deleted/exported (.ics) in prefs. gnome_45 has no prefs UI for these (edit via dconf).
 
 ## Build / install / test loop (no package.json, no build system)
 
