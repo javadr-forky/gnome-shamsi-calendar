@@ -7,7 +7,7 @@ GNOME Shell extension: Persian (Shamsi) calendar + Islamic/Gregorian dates, offi
 The same extension is maintained as **near-duplicate copies**, one per supported GNOME-shell version range, under:
 
 ```
-extension/gnome_46-50/shamsi-calendar@gnome.scr.ir/   ← most actively maintained
+extension/gnome_46-51/shamsi-calendar@gnome.scr.ir/   ← most actively maintained
 extension/gnome_45/shamsi-calendar@gnome.scr.ir/
 ```
 
@@ -15,7 +15,7 @@ extension/gnome_45/shamsi-calendar@gnome.scr.ir/
 - Both remaining folders use the `ExtensionPreferences`/`import gi://` GJS API; port changes between them as needed.
 - `extension/Versions.txt` tracks per-folder compatibility, last-update dates, and the `version` number set in each `metadata.json` (they differ per folder — keep in sync when bumping).
 
-## Core source files (gnome_46-50 example)
+## Core source files (gnome_46-51 example)
 
 - `extension.js` — shell indicator/button, wiring.
 - `calendar.js` (~1.1k lines), `Tarikh.js` (~1.6k) — main logic (calendar + Jalali/Persian date math).
